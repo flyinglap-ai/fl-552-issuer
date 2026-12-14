@@ -2,12 +2,12 @@
   "keys": [
     {
       "kty": "EC",
-      "x": "TYumSY71I1bRdEMzE7GXRMKQYoh3VD0jiUM5IQKFIMs",
-      "y": "un7Bze1T0eff9BCgO_sgfk7bt6g3B4nnSwgD0VjLM98",
+      "x": "bjDvsg9SSYZC3wpr67vt4zlvFaTKvi9CMz9zDKHtYBA",
+      "y": "dgjQxHiBRZvUZqHMq2tb74xM8L7-fGT-pUBDypoCVTo",
       "crv": "P-256",
-      "kid": "fl552-endpoint-probe-1",
       "alg": "ES256",
-      "use": "sig"
+      "use": "sig",
+      "kid": "fl552-isolated-provider-1"
     }
   ]
 }
