@@ -1,0 +1,7 @@
+{
+  "issuer": "https://flyinglap-ai.github.io/fl-552-issuer",
+  "jwks_uri": "https://flyinglap-ai.github.io/fl-552-issuer/jwks.json",
+  "id_token_signing_alg_values_supported": [
+    "ES256"
+  ]
+}
